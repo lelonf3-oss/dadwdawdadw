@@ -1,0 +1,7 @@
+{
+  "required": true,
+  "package": "net.villagerchaos.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": ["VillagerEntityMixin"],
+  "injectors": { "defaultRequire": 1 }
+}

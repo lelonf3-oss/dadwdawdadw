@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "id": "villagerchaos",
+  "version": "${version}",
+  "name": "Village Chaos",
+  "description": "Villagers in villages think the world is ending and go insane.",
+  "environment": "*",
+  "entrypoints": { "main": ["net.villagerchaos.VillagerChaosMod"] },
+  "mixins": ["villagerchaos.mixins.json"],
+  "depends": { "fabricloader": ">=0.16.0", "minecraft": "1.21.1", "java": ">=21" }
+}
